@@ -41,8 +41,10 @@ $ pip install tensorboard opencv-python scikit-learn
     - VPO: [[Link]](https://github.com/cyh-0/CAVP?tab=readme-ov-file)
     - IS4: [[Link]](https://github.com/kaistmm/SSLalignment)
         - Referred to as IS3 on the linked page.
-    - Synthetic VGGSound Clone1: To be released.
-    - Synthetic VGGSound Clone2: To be released.
+    - VGGSynth1 [[Link]](https://huggingface.co/datasets/swimmiing/VGGSynth1)
+      - Synthetic VGGSound Clone1
+    - VGGSynth2 [[Link]](https://huggingface.co/datasets/swimmiing/VGGSynth2)
+      - Synthetic VGGSound Clone2
 
 ## Model preparation
 
@@ -95,9 +97,9 @@ If you use this project, please cite this project as:
 
 ```latex
 @inproceedings{senocak2026howfar,
-      title={How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?}, 
-      author={Arda Senocak and Sooyoung Park and Tae-Hyun Oh and Joon Son Chung},
-      booktitle = {Proceedings of the IEEE conference on computer vision and pattern recognition},
+      title={How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?},
+      author={Senocak, Arda and Park, Sooyoung and Oh, Tae-Hyun and Chung, Joon Son}, 
+      booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
       year={2026},
 }
 ```
