@@ -1,0 +1,30 @@
+model:
+  module_name: ACL
+  args:
+    class: ACL
+    clip: ViT-B-16
+    audio_backbone: BEATs
+    audio_proj: FGA512
+
+pretrain:
+  audio_backbone: ./pretrain/BEATs_iter3_plus_AS2M_finetuned_on_AS2M_cpt2.pt
+
+loss:
+  - ACLImage
+  - ACLFeature
+  - AreaReg
+
+loss_w:
+  - 1
+  - 1
+  - 1
+
+fga_conf:
+  FGA:
+    input_size: 768
+    output_size: 768
+
+  FGA512:
+    input_size: 768
+    output_size: 512
+
